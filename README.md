@@ -16,7 +16,7 @@
 <p align="center">
   <sub><b>CONTRIBUTORS</b></sub><br>
   <b>Alioune Badara Diouf</b> — platform design, vision pipeline, control software and firmware<br>
-  <b>Louis Enee-Ratinier</b> — biologist; preparation of the biological samples and of the
+  <b>Louis Enee-Ratinier</b> — assistant engineer; preparation of the biological samples and of the
   injection solutions at the working volumes, and loading of the micropipettes<br>
   <sub>ISIR (UMR 7222) · IBPS zebrafish platform — Sorbonne University</sub>
 </p>
@@ -26,7 +26,7 @@
     <td align="center" colspan="2"><img src="docs/media/sample_preparation.gif" width="700" alt="Four steps of sample preparation: embryo collection, solution preparation, capillary loading, mounting"></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><sub><b>Before every run.</b> Eggs collected and staged, injection mix diluted and metered to the working volume,<br>capillary back-filled, loaded pipette mounted — the preparation carried out by biologist <b>Louis Enee-Ratinier</b><br>(IBPS zebrafish platform), without which the automated runs below have nothing to inject.</sub></td>
+    <td align="center" colspan="2"><sub><b>Before every run.</b> Eggs collected and staged, injection mix diluted and metered to the working volume,<br>capillary back-filled, loaded pipette mounted — the preparation carried out by assistant engineer <b>Louis Enee-Ratinier</b><br>(IBPS zebrafish platform), without which the automated runs below have nothing to inject.</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/media/injection_demo.gif" width="420" alt="Automated injection run"></td>
@@ -161,7 +161,7 @@ ISIR (UMR 7222), Sorbonne University
 [badaradiouf101@gmail.com](mailto:badaradiouf101@gmail.com) ·
 [LinkedIn](https://www.linkedin.com/in/alioune-badara-diouf-019036120)
 
-**Louis Enee-Ratinier** — Biologist, IBPS zebrafish platform, Sorbonne University
+**Louis Enee-Ratinier** — Assistant Engineer, IBPS zebrafish platform, Sorbonne University
 *Biological sample preparation: embryo collection and staging, preparation of the
 injection solutions at the working concentrations and volumes, and loading of the
 micropipettes used in the runs shown here.*
